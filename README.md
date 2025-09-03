@@ -1,2 +1,13 @@
-# GetGithubUserInfo
-A simple web app built with JavaScript, HTML, and Tailwind CSS that allows users to search GitHub profiles by username and displays details such as profile picture, bio, repositories, and followers.
+GetGithubUserInfo is a lightweight web application that fetches and displays GitHub user details using the GitHub API. 
+Users can enter a GitHub username, and the app shows their profile information including avatar, bio, number of repositories, followers, following, and more.
+
+✨ Features:
+- Search any GitHub user by username  
+- Display profile picture, bio, and stats  
+- Responsive design with Tailwind CSS  
+- Simple and clean UI  
+
+🛠️ Built With:
+- HTML  
+- Tailwind CSS  
+- JavaScript (Fetch API)  
